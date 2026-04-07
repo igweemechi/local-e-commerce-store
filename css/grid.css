@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section{
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100px 250px 250px 100px;
+    gap: 10px;
+}
+section div {
+    background-color: blue;
+}
+section .div01, .div06 {
+    background-color: orangered;
+    grid-column: span 3;
+}
+section .div02{
+    background-color: green;
+    grid-row: span 2;
+}
+section .div03 {
+    background-color: purple;
+    grid-column: span 2;
+}section .div04 {
+    background-color: red;
+}

@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0%;
+    font-family: "Poppins", sans-serif;;
+}
+section{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+
+
+}
+div{
+    width: 350px;
+    height: 200px;
+    background-color: red;
+    border-radius: 10px;
+
+}
+.div01{
+ background-color: blue;
+}
+.div02{
+ background-color: brown;
+}
+.div03{
+ background-color: orange;
+ order: 2;
+}
+.div04{
+ background-color: purple;
+}
+/* Hide checkbox */
+.menu-toggle {
+  display: none;
+}
+
+/* Mobile Styling */
+@media (max-width: 768px) {
+  .menu {
+    display: none; /* Hide menu initially */
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: #333;
+  }
+
+  .hamburger {
+    display: block;
+    cursor: pointer;
+    font-size: 2rem;
+  }
+
+  /* The magic: Show menu when checkbox is checked */
+  .menu-toggle:checked ~ .menu {
+    display: flex;
+  }
+}
+
+/* Desktop Styling */
+@media (min-width: 769px) {
+  .hamburger {
+    display: none;
+  }
+  .menu {
+    display: flex;
+  }
+}
